@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Task Helper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>📅 Syllabus Deadline Extractor</h1>
+    <p>Paste your syllabus text below to extract important deadlines.</p>
+
+    <textarea id="syllabus" placeholder="Paste syllabus text here..."></textarea>
+    <button onclick="extractTasks()">Extract Deadlines</button>
+
+    <h2>📝 Extracted Tasks</h2>
+    <ul id="output"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
